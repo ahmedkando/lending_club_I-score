@@ -1,0 +1,29 @@
+{
+  "config_sha256": "cc2c115f2702ad45f8b991e2c5a82a2b36377ac5f885fcb5cc721fc19fd71b48",
+  "raw_sha256": "23783ef320e4df24ac113d6e5b830edb909912b7783d49b89aacd5690dc9120c",
+  "observation_cutoff": "2019-03-01",
+  "maturity_buffer_months": 3,
+  "splits": {
+    "train": {
+      "start": "2012-08-01",
+      "end": "2013-12-01",
+      "loans": 125144,
+      "bad": 15634,
+      "default_rate": 0.12493
+    },
+    "validation": {
+      "start": "2014-01-01",
+      "end": "2014-12-01",
+      "loans": 162570,
+      "bad": 22315,
+      "default_rate": 0.13726
+    },
+    "test": {
+      "start": "2015-01-01",
+      "end": "2015-12-01",
+      "loans": 282615,
+      "bad": 42006,
+      "default_rate": 0.14863
+    }
+  }
+}

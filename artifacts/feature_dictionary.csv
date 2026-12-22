@@ -1,0 +1,28 @@
+feature,iscore_category,description,type,train_missing_rate
+delinq_2yrs,Payment history,30+ day delinquencies in the past 2 years,numeric,0.0
+mths_since_last_delinq,Payment history,Months since last delinquency; missing usually means none recorded,numeric,0.5576
+pub_rec,Payment history,Derogatory public records,numeric,0.0
+pub_rec_bankruptcies,Payment history,Public-record bankruptcies,numeric,0.0
+num_tl_90g_dpd_24m,Payment history,Accounts 90+ days past due in the past 24 months,numeric,0.0304
+revol_bal,Amounts owed,Total revolving balance,numeric,0.0
+revol_util,Amounts owed,"Revolving credit utilization, percent",numeric,0.0006
+dti,Amounts owed,"Debt-to-income ratio, percent",numeric,0.0
+tot_cur_bal,Amounts owed,Total current balance of all accounts,numeric,0.0304
+total_bal_ex_mort,Amounts owed,Total balance excluding mortgage,numeric,0.0
+bc_util,Amounts owed,"Bankcard utilization, percent",numeric,0.0089
+credit_history_months,Credit history,Months from earliest credit line to issue date,numeric,0.0
+mo_sin_old_rev_tl_op,Credit history,Months since oldest revolving account opened,numeric,0.0304
+mo_sin_old_il_acct,Credit history,Months since oldest instalment account opened,numeric,0.0734
+inq_last_6mths,New credit,Credit inquiries in the past 6 months,numeric,0.0
+acc_open_past_24mths,New credit,Accounts opened in the past 24 months,numeric,0.0
+num_tl_op_past_12m,New credit,Accounts opened in the past 12 months,numeric,0.0304
+mths_since_recent_inq,New credit,Months since most recent inquiry,numeric,0.1148
+open_acc,Credit mix,Open credit lines,numeric,0.0
+total_acc,Credit mix,Total credit lines,numeric,0.0
+num_il_tl,Credit mix,Instalment accounts,numeric,0.0304
+num_rev_accts,Credit mix,Revolving accounts,numeric,0.0304
+mort_acc,Credit mix,Mortgage accounts,numeric,0.0
+annual_inc,Supplementary,Self-reported annual income,numeric,0.0
+emp_length_years,Supplementary,"Employment length, 0 to 10+ years",numeric,0.0483
+home_ownership,Supplementary,Home ownership status,categorical,0.0
+verification_status,Supplementary,Income verification status,categorical,0.0

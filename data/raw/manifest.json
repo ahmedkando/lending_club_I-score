@@ -1,0 +1,9 @@
+{
+  "path": "data/raw/loan.csv",
+  "sha256": "23783ef320e4df24ac113d6e5b830edb909912b7783d49b89aacd5690dc9120c",
+  "rows": 2260668,
+  "original_columns": 145,
+  "selected_columns": 32,
+  "non_numeric_values_set_to_missing": {},
+  "latest_payment_month": "2019-02-01"
+}

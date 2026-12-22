@@ -1,0 +1,20 @@
+raw_csv: data/raw/loan.csv
+chunk_size: 100000
+
+observation_cutoff: "2019-03-01"
+maturity_buffer_months: 3
+
+terms: [36]
+application_types: ["Individual"]
+
+split:
+  train_start: "2012-08-01"
+  train_end: "2013-12-01"
+  validation_end: "2014-12-01"
+  test_end: "2015-12-01"
+
+woe:
+  max_bins: 10
+  min_bin_fraction: 0.05
+  smoothing: 0.5
+  monotonic: true
