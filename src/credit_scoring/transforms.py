@@ -28,15 +28,27 @@ def clean_loans(frame: pd.DataFrame) -> pd.DataFrame:
     result = frame.copy()
     result["issue_d"] = parse_month(result["issue_d"])
     result["earliest_cr_line"] = parse_month(result["earliest_cr_line"])
+    
     result["term_months"] = parse_term(result["term"])
+    
     result["emp_length_years"] = parse_emp_length(result["emp_length"])
-    for column in ("loan_status", "application_type", "home_ownership",
-                   "verification_status"):
+    
+    for column in (
+        "loan_status",
+        "application_type",
+        "home_ownership",
+        "verification_status"):
         result[column] = result[column].str.strip()
     result["home_ownership"] = result["home_ownership"].replace(["ANY", "NONE"], "OTHER")
 
-    for column in ("revol_bal", "revol_util", "annual_inc", "tot_cur_bal",
-                   "total_bal_ex_mort", "bc_util"):
+    for column in (
+        "revol_bal", 
+        "revol_util",
+        "annual_inc",
+        "tot_cur_bal",
+        "total_bal_ex_mort",
+        "bc_util"
+        ):
         result[column] = result[column].where(result[column] >= 0)
     # -1 and 999 are placeholders in dti, not real ratios.
     result["dti"] = result["dti"].where((result["dti"] >= 0) & (result["dti"] < 999))

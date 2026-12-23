@@ -47,6 +47,7 @@ def add_features(frame: pd.DataFrame) -> pd.DataFrame:
     result = frame.copy()
     issued, first = result["issue_d"], result["earliest_cr_line"]
     months = (issued.dt.year - first.dt.year) * 12 + (issued.dt.month - first.dt.month)
+    #Because the original earliest_cr_line is a date, while our model needs a numerical measurement of credit-history length.
     result["credit_history_months"] = months.where(months >= 0)
     return result
 

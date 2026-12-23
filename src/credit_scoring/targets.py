@@ -11,7 +11,11 @@ BAD_STATUSES = {"Charged Off", "Default"}
 
 
 def is_mature(
-    issue_d: pd.Series, term_months: pd.Series, *, cutoff: str, buffer_months: int
+    issue_d: pd.Series,
+    term_months: pd.Series,
+    *,
+    cutoff: str, 
+    buffer_months: int
 ) -> pd.Series:
     """True when the contractual term plus buffer has passed by the cutoff."""
     end = pd.Timestamp(cutoff)
