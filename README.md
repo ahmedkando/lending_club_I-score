@@ -1,4 +1,4 @@
-# Lending Club credit scorecard: Person 1 (data and WOE)
+# Lending Club credit scorecard
 
 An i-Score-inspired research scorecard. It does not reproduce the official Egyptian i-Score.
 
@@ -17,14 +17,11 @@ An i-Score-inspired research scorecard. It does not reproduce the official Egypt
   validation 2014, test 2015.
 
 ## Handoffs
-- Person 3: `data/interim/loan_selected.parquet` (status and missingness audit),
+-  `data/interim/loan_selected.parquet` (status and missingness audit),
   `data/processed/train.parquet` (default-rate EDA), `artifacts/feature_dictionary.csv`.
-- Person 2: `data/processed/*_woe.parquet`, `artifacts/tables/woe_tables.csv`.
+-  `data/processed/*_woe.parquet`, `artifacts/tables/woe_tables.csv`.
   WOE = ln(good/bad) and the model predicts P(default), so coefficients should be
   negative. Investigate any positive one.
   IV = sum((good_dist - bad_dist) * woe) per feature.
 
-## Review before final submission
-- Check `data_quality.csv` for fields with very different missing rates across splits.
-- Check each feature in `woe_tables.csv`; monotonic merging can hide a real U-shape.
-- A field that ends with one non-missing bin carries little information.
+
